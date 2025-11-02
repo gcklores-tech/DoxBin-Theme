@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Neo-Y2K Modern Theme (Doxbin)",
+  "version": "2.0.0",
+  "description": "A modernized dark neon theme with click-to-copy for doxbin.com",
+  "author": "You",
+  "icons": {
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.doxbin.com/*", "*://doxbin.com/*"],
+      "css": ["style.css"],
+      "js": ["copy.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["icon.png"],
+      "matches": ["*://*.doxbin.com/*", "*://doxbin.com/*"]
+    }
+  ]
+}
